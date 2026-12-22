@@ -1,0 +1,17 @@
+{
+  "name": "alpha-atlas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bilingual study site: Python, math, ML and alpha research for WorldQuant BRAIN",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:py": "node scripts/extract-python.mjs && uv run --project scripts/pycheck --python 3.12 python scripts/pycheck/run_blocks.py",
+    "serve": "python3 -m http.server 8774 --bind 127.0.0.1 --directory site"
+  },
+  "devDependencies": {
+    "katex": "0.16.21",
+    "marked": "15.0.6",
+    "@highlightjs/cdn-assets": "11.11.1"
+  }
+}

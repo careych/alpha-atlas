@@ -1,0 +1,19 @@
+{
+  "name": "Alpha Atlas",
+  "version": "1.0.0",
+  "routes": ["home", "glossary", "review", "journal", "library", "labs", "about"],
+  "macros": {
+    "\\Cov": "\\operatorname{Cov}",
+    "\\Var": "\\operatorname{Var}",
+    "\\Corr": "\\operatorname{Corr}",
+    "\\E": "\\mathbb{E}",
+    "\\R": "\\mathbb{R}",
+    "\\rank": "\\operatorname{rank}",
+    "\\sign": "\\operatorname{sign}",
+    "\\argmin": "\\operatorname*{arg\\,min}",
+    "\\argmax": "\\operatorname*{arg\\,max}",
+    "\\IC": "\\mathrm{IC}",
+    "\\IR": "\\mathrm{IR}",
+    "\\SR": "\\mathrm{SR}"
+  }
+}
