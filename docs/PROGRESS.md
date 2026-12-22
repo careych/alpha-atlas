@@ -66,7 +66,7 @@ Last updated: 2026-12-22
 ## Not done / open
 
 - BRAIN Learn needs a login, so BRAIN-specific facts (operator signatures, default settings, submission thresholds, Fitness) are flagged `[!warn]` in lessons and still need checking against BRAIN Learn.
-- GitHub repo and Pages: in progress.
+- Done: public repo https://github.com/careych/alpha-atlas; GitHub Pages serves the `gh-pages` branch at https://careych.github.io/alpha-atlas/ (update with `git subtree push --prefix site origin gh-pages`).
 - Real browser right-click and touch long-press on an actual phone were not tested; only headless Chrome with synthetic events.
 
 ## Next step
